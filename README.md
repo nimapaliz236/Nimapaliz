@@ -39,11 +39,25 @@ University of Kurdistan, Iran
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,git,github,pycharm" />
-</p>
+**Programming Languages**
+- Python
+
+**Machine Learning & Deep Learning**
+- PyTorch
+- Scikit-learn
+- Convolutional Neural Networks (CNN)
+
+**Computer Vision**
+- OpenCV
+- Image Classification
+- Image Processing
+
+**Tools & Technologies**
+- Git
+- GitHub
+- PyCharm
 
 ---
 
